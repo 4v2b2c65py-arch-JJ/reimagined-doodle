@@ -1,0 +1,33 @@
+{
+  "allowlist": {
+    "commands": [
+      "./result",
+      "zsh run_json.zsh",
+      "python3 run_ex.py",
+      "node result_node.js",
+      "zsh test_bench.zsh",
+      "zsh hard_math_test.zsh"
+    ],
+    "outputs": [
+      "sine",
+      "me",
+      "js",
+      "info",
+      "promotion",
+      "ticker_path",
+      "exe_path",
+      "timestamp"
+    ],
+    "math_ops": [
+      "sin",
+      "cos",
+      "sqrt",
+      "atan2",
+      "pow"
+    ],
+    "platforms": ["posix"],
+    "exit_codes": [0]
+  },
+  "version": 1,
+  "created": "2026-12-07T01:55:08Z"
+}
